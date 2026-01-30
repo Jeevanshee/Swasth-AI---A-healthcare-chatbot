@@ -1,0 +1,36 @@
+{
+    "harshitamamtora3@gmail.com": {
+        "email": "harshitamamtora3@gmail.com",
+        "name": "Guest User",
+        "age": null,
+        "blood_group": null,
+        "appointments": [
+            {
+                "id": "apt_1767019038",
+                "doctor_name": "Chauhan dr",
+                "date": "2025-05-15",
+                "time": "23:07",
+                "reason": "Fever",
+                "status": "Upcoming"
+            }
+        ],
+        "medical_records": [
+            {
+                "id": "rec_1767018994",
+                "date": "2025-05-13",
+                "type": "Vaccination",
+                "description": "COVID ",
+                "doctor_name": "",
+                "file_url": null
+            }
+        ]
+    },
+    "harshita.mamtora@gmail.com": {
+        "email": "harshita.mamtora@gmail.com",
+        "name": "Guest User",
+        "age": null,
+        "blood_group": null,
+        "appointments": [],
+        "medical_records": []
+    }
+}

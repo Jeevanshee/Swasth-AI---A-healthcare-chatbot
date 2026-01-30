@@ -1,0 +1,56 @@
+{
+  "test@example.com": [
+    {
+      "id": "6e1d8bac-4069-4379-9f7c-9a6c83093ab7",
+      "timestamp": "2025-12-18T12:53:26.312457",
+      "role": "user",
+      "message": "What is Kawasaki disease?"
+    },
+    {
+      "id": "893418c9-c1e4-41b4-8dfe-7f1578cfae07",
+      "timestamp": "2025-12-18T12:53:27.220696",
+      "role": "bot",
+      "message": "Based on my knowledge base: The flu is a contagious respiratory illness caused by influenza viruses that infect the nose, throat, and sometimes the lungs. It can cause mild to severe illness, and at times can lead to death. Diabetes is a chronic (long-lasting) health condition that affects how your body turns food into energy. Most of the food you eat is broken down into sugar (glucose) and released into your bloodstream.\n\n(Disclaimer: I am an AI assistant provided for informational purposes only.)"
+    }
+  ],
+  "harshita.mamtora@gmail.com": [
+    {
+      "id": "2b62d9b0-c3e4-4506-995f-63f57f64e2ef",
+      "timestamp": "2025-12-18T15:39:24.887730",
+      "role": "user",
+      "message": "Can you tell me about cholera"
+    },
+    {
+      "id": "0158000b-3e1c-4410-91bb-9158384e11e9",
+      "timestamp": "2025-12-18T15:39:27.783644",
+      "role": "bot",
+      "message": "**Based on my database:**\n\nDisease: Cholera\nNote: Only the disease name is available in the records. Detailed description, symptoms, and treatment are missing. Please consult a doctor.\n\nDisease: enteroinvasive E. coli\nNote: Only the disease name is available in the records. Detailed description, symptoms, and treatment are missing. Please consult a doctor.\n\n*(Manual Mode)*"
+    },
+    {
+      "id": "1ecd203d-2c26-4579-9f55-e11e34cc64b8",
+      "timestamp": "2025-12-18T15:39:34.514584",
+      "role": "user",
+      "message": "malaria?"
+    },
+    {
+      "id": "9ce0d6fa-5064-4976-8ccc-e419b0d86993",
+      "timestamp": "2025-12-18T15:39:34.820679",
+      "role": "bot",
+      "message": "**Based on my database:**\n\nDisease: Malaria Facts\nNote: Only the disease name is available in the records. Detailed description, symptoms, and treatment are missing. Please consult a doctor.\n\nDisease: Pneumonic Plague\nNote: Only the disease name is available in the records. Detailed description, symptoms, and treatment are missing. Please consult a doctor.\n\n*(Manual Mode)*"
+    }
+  ],
+  "test@test.com": [
+    {
+      "id": "31e8912d-4af5-4ccc-ab9e-3ec07c6de4e7",
+      "timestamp": "2025-12-19T23:04:36.381846",
+      "role": "user",
+      "message": "I feel very anxious and stressed"
+    },
+    {
+      "id": "5521bcbe-e78f-4a6e-b8c6-f121de4c8546",
+      "timestamp": "2025-12-19T23:04:36.382644",
+      "role": "bot",
+      "message": "I hear you. Anxiety can be overwhelming, but we can manage it together. \ud83d\udc99\n\nTry this simple exercise:\n\n\ud83c\udf2c\ufe0f **4-7-8 Breathing**: Inhale for 4s, hold for 7s, exhale for 8s. Repeat 4 times.\n\nHow does that feel?"
+    }
+  ]
+}

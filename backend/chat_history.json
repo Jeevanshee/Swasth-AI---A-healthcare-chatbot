@@ -1,0 +1,80 @@
+{
+  "test@debug.com": [
+    {
+      "id": "fd46a878-8d22-4a5f-abeb-1dacacf70ba6",
+      "timestamp": "2025-12-29T16:51:05.332820",
+      "role": "user",
+      "message": "Hello, this is a test."
+    },
+    {
+      "id": "455c4b7e-a505-4f0c-bece-7cdbd8a110da",
+      "timestamp": "2025-12-29T16:51:05.339527",
+      "role": "bot",
+      "message": "My current medical library doesn't contain a specific entry for that, I'm afraid. But I'm constantly learning. Is there a broader topic or a different condition you'd like to explore?"
+    }
+  ],
+  "test@example.com": [
+    {
+      "id": "6f2b4503-a144-438e-b4e9-6aed90d18b99",
+      "timestamp": "2026-01-13T14:14:18.335476",
+      "role": "user",
+      "message": "Rabies"
+    },
+    {
+      "id": "2b36e574-3f19-494b-b09b-ffc0d00b9bc9",
+      "timestamp": "2026-01-13T14:14:18.347252",
+      "role": "bot",
+      "message": "I can certainly help with that. Here is a detailed breakdown:\n\n# Rabies\n**Condition Type:** Infectious Disease\n\nHere's the breakdown of the most common symptoms:\n- Fever\n- Headache\n- Excess salivation\n- Muscle spasms\n- Confusion\n\n**What typically causes this:**\n- Animal bite\n\n**Recommended Prevention Steps:**\n- Consult doctor\n\n> **Doctor's Note:** See a doctor if symptoms persist.\n\n---\n\n**Understanding is key. Shall we stick with this topic and look at prevention strategies next?**\n\n*Disclaimer: This information is retrieved directly from our medical database and is not a medical diagnosis.*"
+    },
+    {
+      "id": "c26aee31-f2fe-4f55-a6b1-d93af3ee9070",
+      "timestamp": "2026-01-13T14:18:44.908038",
+      "role": "user",
+      "message": "Rabies"
+    },
+    {
+      "id": "9a7c61a5-6684-4d05-ab28-cf072bb534a6",
+      "timestamp": "2026-01-13T14:18:44.922630",
+      "role": "bot",
+      "message": "That's a great question. Understanding your health is so important. Here is what you need to know:\n\n# Rabies\n**Condition Type:** Infectious Disease\n\nHere's the breakdown of the most common symptoms:\n- Fever\n- Headache\n- Excess salivation\n- Muscle spasms\n- Confusion\n\n**What typically causes this:**\n- Animal bite\n\n**Recommended Prevention Steps:**\n- Consult doctor\n\n> **Doctor's Note:** See a doctor if symptoms persist.\n\n---\n\n**Does that answer your question? I can also break down the symptoms of Rabies if you want to double-check?**\n\n*Disclaimer: This information is retrieved directly from our medical database and is not a medical diagnosis.*"
+    }
+  ],
+  "harshitamamtora3@gmail.com": [
+    {
+      "id": "fb3d3f1c-a649-437d-bb27-8aeb236b818d",
+      "timestamp": "2026-01-17T15:23:35.936960",
+      "role": "user",
+      "message": "hello"
+    },
+    {
+      "id": "de087bfa-f94c-4178-a7f3-55579224e27e",
+      "timestamp": "2026-01-17T15:23:35.950631",
+      "role": "bot",
+      "message": "Hi! I hope your day is going well. I'm here to provide you with accurate health info and support. What's on your mind?"
+    },
+    {
+      "id": "b3494071-f19a-4379-ba9c-bdbdd516fd79",
+      "timestamp": "2026-01-17T15:45:05.741261",
+      "role": "user",
+      "message": "tell me about diabetes "
+    },
+    {
+      "id": "8aa6725b-390f-4b24-84f7-c07a71440cef",
+      "timestamp": "2026-01-17T15:45:05.870392",
+      "role": "bot",
+      "message": "I'd love to help you understand that better. Knowledge is power when it comes to health. Here is a compassionate guide:\n\n# Diabetes Mellitus\n**Condition Type:** Chronic Metabolic Disorder\n\n**Source:** Aligned with WHO/NIH standards \u2705\n\nHere's the breakdown of the most common symptoms:\n- Increased thirst and frequent urination\n- Extreme hunger\n- Unexplained weight loss\n- Fatigue and weakness\n- Blurred vision\n\n**What typically causes this:**\n- Type 1: Autoimmune destruction of insulin-producing cells\n- Type 2: Insulin resistance and inadequate insulin production\n- Genetic predisposition\n- Obesity and physical inactivity\n- Poor diet high in processed foods and sugar\n\n**Recommended Prevention Steps:**\n- Maintain healthy weight\n- Exercise regularly\n- Eat a balanced diet rich in whole grains, fruits, and vegetables\n- Limit sugar and processed foods\n- Regular health screenings if at risk\n\n> **Doctor's Note:** See a doctor immediately if you experience excessive thirst, frequent urination, unexplained weight loss, or if you have risk factors and want screening.\n\n---\n\n**Does that answer your question? I can also break down the symptoms of Diabetes Mellitus if you want to double-check?**\n\n*Disclaimer: This information is retrieved directly from our medical database and is not a medical diagnosis.*"
+    },
+    {
+      "id": "64ae0049-e3cd-4fab-bc87-3cda065b827d",
+      "timestamp": "2026-01-20T17:08:24.858185",
+      "role": "user",
+      "message": "MERS"
+    },
+    {
+      "id": "237b5a5a-5f95-41b5-965b-bf7ae0ebd181",
+      "timestamp": "2026-01-20T17:08:26.279342",
+      "role": "bot",
+      "message": "I'm happy to walk you through this. You're taking a great step by informing yourself. Here is the information:\n\n# MERS (Middle East Respiratory Syndrome)\n**Condition Type:** Viral Infection\n\n\nHere's the breakdown of the most common symptoms:\n- Fever\n- Cough\n- Shortness of breath\n\n**What typically causes this:**\n- MERS-CoV (camels)\n\n**Recommended Prevention Steps:**\n- Hygiene around camels\n\n> **Doctor's Note:** See a doctor for respiratory illness after travel to Middle East.\n\n---\n\n**Does that answer your question? I can also break down the symptoms of MERS (Middle East Respiratory Syndrome) if you want to double-check?**\n\n*Disclaimer: This information is retrieved directly from our medical database and is not a medical diagnosis.*"
+    }
+  ]
+}

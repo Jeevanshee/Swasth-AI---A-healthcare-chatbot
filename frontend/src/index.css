@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-50 text-gray-900 dark:bg-dark-bg dark:text-white transition-colors duration-300;
+}
+
+.input-field {
+  @apply w-full bg-white text-gray-900 border border-gray-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500 dark:bg-dark-surface dark:border-gray-700 dark:text-white dark:focus:ring-neon-blue transition-all placeholder-gray-400 dark:placeholder-gray-500;
+}
+
+/* Force dark background for autofill */
+.input-field:-webkit-autofill,
+.input-field:-webkit-autofill:hover,
+.input-field:-webkit-autofill:focus,
+.input-field:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px #1E1E1E inset !important;
+  -webkit-text-fill-color: white !important;
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-neon-blue to-neon-purple text-white font-bold py-3 px-6 rounded-full shadow-lg hover:shadow-neon-blue/50 transition-all hover:scale-105 active:scale-95;
+}
+
+.card {
+  @apply bg-white border border-gray-200 shadow-lg dark:bg-dark-card dark:border-gray-800 dark:shadow-xl transition-all;
+}
+
+/* 3D Flip Card Utilities */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}

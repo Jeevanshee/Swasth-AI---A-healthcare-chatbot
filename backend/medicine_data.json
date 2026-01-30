@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Paracetamol",
+    "aliases": ["Acetaminophen", "Tylenol", "Panadol", "Dolo"],
+    "uses": ["Pain relief", "Fever reduction", "Headache", "Muscle aches"],
+    "dosage": "Adults: 500mg - 1000mg every 4-6 hours. Max 4000mg per day.",
+    "side_effects": ["Nausea", "Stomach pain", "Loss of appetite", "Dark urine (rare)"],
+    "precautions": "Do not take with other products containing paracetamol. Caution if you have liver disease.",
+    "interactions": ["Warfarin (high doses)", "Alcohol", "Isoniazid"],
+    "type": "Analgesic / Antipyretic"
+  },
+  {
+    "name": "Ibuprofen",
+    "aliases": ["Advil", "Motrin", "Brufen"],
+    "uses": ["Pain relief", "Inflammation", "Fever", "Arthritis", "Menstrual cramps"],
+    "dosage": "Adults: 200mg - 400mg every 4-6 hours. Max 1200mg (OTC) or 3200mg (prescribed) per day.",
+    "side_effects": ["Stomach upset", "Heartburn", "Nausea", "Dizziness", "Stomach bleeding (rare)"],
+    "precautions": "Take with food to minimize stomach upset. Avoid if you have ulcers or asthma.",
+    "interactions": ["Aspirin", "Steroids", "Blood thinners (Warfarin)", "Lithium", "Methotrexate"],
+    "type": "NSAID (Non-Steroidal Anti-Inflammatory Drug)"
+  },
+  {
+    "name": "Amoxicillin",
+    "aliases": ["Amoxil", "Moxatag"],
+    "uses": ["Bacterial infections", "Pneumonia", "Bronchitis", "Ear infections", "UTI"],
+    "dosage": "Varies by infection. Typically 250mg-500mg every 8 hours or 500mg-875mg every 12 hours.",
+    "side_effects": ["Diarrhea", "Nausea", "Rash", "Yeast infection"],
+    "precautions": "Finish the full course even if you feel better. Check for penicillin allergy.",
+    "interactions": ["Methotrexate", "Warfarin", "Allopurinol", "Oral contraceptives (reduced effectiveness)"],
+    "type": "Antibiotic (Penicillin-type)"
+  },
+  {
+    "name": "Cetirizine",
+    "aliases": ["Zyrtec", "Cetzine"],
+    "uses": ["Hay fever", "Allergy symptoms", "Hives", "Itching", "Runny nose"],
+    "dosage": "Adults: 10mg once daily.",
+    "side_effects": ["Drowsiness", "Dry mouth", "Fatigue"],
+    "precautions": "May cause drowsiness. Use caution when driving.",
+    "interactions": ["Alcohol", "Sedatives", "Theophylline"],
+    "type": "Antihistamine"
+  },
+  {
+    "name": "Metformin",
+    "aliases": ["Glucophage", "Fortamet"],
+    "uses": ["Type 2 Diabetes", "PCOS"],
+    "dosage": "Typically 500mg - 1000mg twice daily with meals.",
+    "side_effects": ["Nausea", "Diarrhea", "Stomach upset", "Metallic taste"],
+    "precautions": "Take with food. Monitor kidney function.",
+    "interactions": ["Contrast dyes (iodine)", "Alcohol", "Cimetidine"],
+    "type": "Antidiabetic"
+  },
+  {
+    "name": "Aspirin",
+    "aliases": ["Disprin", "Ecosprin"],
+    "uses": ["Pain relief", "Fever", "Inflammation", "Blood thinner (prevent heart attack/stroke)"],
+    "dosage": "Pain: 325-650mg every 4 hours. Heart health: 75-81mg daily.",
+    "side_effects": ["Stomach bleeding", "Nausea", "Easy bruising"],
+    "precautions": "Avoid in children (Reye's syndrome). Avoid if you have bleeding disorders.",
+    "interactions": ["Ibuprofen", "Warfarin", "Steroids", "Methotrexate"],
+    "type": "NSAID / Salicylate"
+  },
+  {
+    "name": "Azithromycin",
+    "aliases": ["Zithromax", "Azithral"],
+    "uses": ["Bacterial infections", "Respiratory infections", "Skin infections"],
+    "dosage": "Typically 500mg on Day 1, then 250mg for 4 days.",
+    "side_effects": ["Diarrhea", "Nausea", "Stomach pain"],
+    "precautions": "May cause heart rhythm changes (QT prolongation).",
+    "interactions": ["Antacids (magnesium/aluminum)", "Warfarin", "Digoxin"],
+    "type": "Antibiotic (Macrolide)"
+  },
+  {
+    "name": "Omeprazole",
+    "aliases": ["Prilosec", "Omez"],
+    "uses": ["GERD", "Acid reflux", "Ulcers"],
+    "dosage": "20mg - 40mg once daily before a meal.",
+    "side_effects": ["Headache", "Stomach pain", "Diarrhea", "Gas"],
+    "precautions": "Long-term use may reduce magnesium/B12 levels and increase bone fracture risk.",
+    "interactions": ["Clopidogrel", "Methotrexate", "Digoxin"],
+    "type": "Proton Pump Inhibitor (PPI)"
+  },
+  {
+    "name": "Atorvastatin",
+    "aliases": ["Lipitor", "Atorva"],
+    "uses": ["High cholesterol", "Lower risk of heart attack/stroke"],
+    "dosage": "10mg - 80mg once daily.",
+    "side_effects": ["Muscle pain", "Digestive problems", "Liver enzyme changes"],
+    "precautions": "Report unexplained muscle pain. Avoid during pregnancy.",
+    "interactions": ["Grapefruit juice", "Certain antibiotics", "Digoxin"],
+    "type": "Statin"
+  },
+  {
+    "name": "Pantoprazole",
+    "aliases": ["Protonix", "Pan40"],
+    "uses": ["GERD", "Acid reflux", "Erosive esophagitis"],
+    "dosage": "40mg once daily.",
+    "side_effects": ["Headache", "Diarrhea", "Stomach pain"],
+    "precautions": "May increase risk of bone fractures with long term use.",
+    "interactions": ["Methotrexate", "Warfarin", "Ampicillin"],
+    "type": "Proton Pump Inhibitor (PPI)"
+  }
+]
