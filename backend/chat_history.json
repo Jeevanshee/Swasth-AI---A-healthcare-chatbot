@@ -76,5 +76,19 @@
       "role": "bot",
       "message": "I'm happy to walk you through this. You're taking a great step by informing yourself. Here is the information:\n\n# MERS (Middle East Respiratory Syndrome)\n**Condition Type:** Viral Infection\n\n\nHere's the breakdown of the most common symptoms:\n- Fever\n- Cough\n- Shortness of breath\n\n**What typically causes this:**\n- MERS-CoV (camels)\n\n**Recommended Prevention Steps:**\n- Hygiene around camels\n\n> **Doctor's Note:** See a doctor for respiratory illness after travel to Middle East.\n\n---\n\n**Does that answer your question? I can also break down the symptoms of MERS (Middle East Respiratory Syndrome) if you want to double-check?**\n\n*Disclaimer: This information is retrieved directly from our medical database and is not a medical diagnosis.*"
     }
+  ],
+  "jeevanshee483@gmail.com": [
+    {
+      "id": "a329947c-82c5-4f0d-a9ad-65879be94904",
+      "timestamp": "2026-01-30T10:00:23.540566",
+      "role": "user",
+      "message": "hello"
+    },
+    {
+      "id": "ea11c122-3abf-4c86-9da2-533412402ae6",
+      "timestamp": "2026-01-30T10:00:23.546061",
+      "role": "bot",
+      "message": "Hello there! I'm SwasthAI. Think of me as your friendly health companion. I'm ready to listen and help with any medical questions you have."
+    }
   ]
 }
